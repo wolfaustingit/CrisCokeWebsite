@@ -51,7 +51,7 @@
 
     <div class="hero__copy">
       <h1 class="hero__name" aria-label="Cris Coke"><span>Cris</span><span>Coke</span></h1>
-      <p class="hero__role">Ruff Ryders tour DJ. Rode with DMX. Now running the nights at Porky&rsquo;s Backyard.</p>
+      <p class="hero__role">Ruff Ryders tour DJ. Rode with DMX. Runs the nights at Porky&rsquo;s Backyard.</p>
       <div class="hero__actions">
         <a class="btn btn--red" href="#card">See the card</a>
         <a class="btn btn--line" href="#contact">Contact Cris</a>
@@ -62,17 +62,20 @@
 
   <main>
     <section class="card" id="card">
-      <h2 class="h2">The card</h2>
+      <div class="card__head">
+        <h2 class="h2">The card</h2>
+        <p class="stamp">No<br>cover</p>
+      </div>
       <ul class="bouts">
-        <li class="bout"><p class="bout__day">Wed</p><div><h3 class="bout__name">Karaoke</h3><p class="bout__note">Cris hosts. Bring a song.</p></div></li>
-        <li class="bout"><p class="bout__day">Thu</p><div><h3 class="bout__name">Throwback Thursday</h3><p class="bout__note">The hits you grew up on.</p></div></li>
-        <li class="bout"><p class="bout__day">Fri</p><div><h3 class="bout__name">Latin Night</h3><p class="bout__note">2nd and 4th Fridays.</p></div></li>
-        <li class="bout"><p class="bout__day">Sat</p><div><h3 class="bout__name">Zydeco Saturday</h3><p class="bout__note">Every Saturday.</p></div></li>
-        <li class="bout"><p class="bout__day">Sun</p><div><h3 class="bout__name">R&amp;B Sunday</h3><p class="bout__note">Close out the weekend.</p></div></li>
+        <li class="bout"><p class="bout__day">Wed</p><h3 class="bout__name">Karaoke</h3><p class="bout__note">Cris hosts. Bring a song.</p></li>
+        <li class="bout"><p class="bout__day">Thu</p><h3 class="bout__name">Throwback Thursday</h3><p class="bout__note">The hits you grew up on.</p></li>
+        <li class="bout"><p class="bout__day">Fri</p><h3 class="bout__name">Latin Night</h3><p class="bout__note">Live band. 2nd and 4th Fridays.</p></li>
+        <li class="bout bout--main"><p class="bout__day">Sat</p><h3 class="bout__name">Zydeco Saturday <span class="bout__tag">Main event</span></h3><p class="bout__note">Live zydeco, every Saturday.</p></li>
+        <li class="bout"><p class="bout__day">Sun</p><h3 class="bout__name">R&amp;B Sunday</h3><p class="bout__note">Slow jams to close the weekend.</p></li>
       </ul>
       <div class="card__foot">
         <a class="btn btn--red" href="https://porkysbackyard.com">Reserve a table</a>
-        <p><b>No cover. Family friendly.</b> Line dance takes the 1st and 3rd Fridays.</p>
+        <p><b>Family friendly, every night.</b> Line dance takes the 1st and 3rd Fridays.</p>
       </div>
     </section>
 
@@ -103,18 +106,19 @@
         <img src="images/booth.jpg" alt="The DJ booth at Porky's Backyard" loading="lazy" width="960" height="1200">
       </div>
       <div>
-        <h2 class="h2">Road tested</h2>
-        <ul class="facts">
-          <li>Official <span>Ruff Ryders</span> tour DJ</li>
-          <li>Road manager and backup DJ for <span>DMX</span></li>
-          <li><span>Ruff Ryders Radio</span> DJ</li>
-          <li><span>Muay Thai</span> fighter and coach</li>
-        </ul>
+        <h2 class="h2">Tale of the tape</h2>
+        <dl class="tape-list">
+          <div><dt>Crew</dt><dd>Ruff Ryders<small>Official tour DJ</small></dd></div>
+          <div><dt>Rode with</dt><dd>DMX<small>Road manager and backup DJ</small></dd></div>
+          <div><dt>On air</dt><dd>Ruff Ryders Radio</dd></div>
+          <div><dt>Discipline</dt><dd>Muay Thai<small>Fighter and coach</small></dd></div>
+          <div><dt>Home ring</dt><dd>Porky&rsquo;s Backyard<small>Resident DJ and promoter</small></dd></div>
+        </dl>
       </div>
     </section>
 
     <section class="contact" id="contact">
-      <h2 class="h2">Get Cris</h2>
+      <h2 class="h2">Contact Cris</h2>
       <p>Bands, DJs, and promoters: pitch a night or ask about playing Porky&rsquo;s.</p>
       <a class="contact__mail" href="mailto:DjCrisCoke@gmail.com?subject=Porky%27s%20Backyard%20entertainment">DjCrisCoke@gmail.com</a>
       <div class="contact__links">
