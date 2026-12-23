@@ -293,87 +293,76 @@ img { display: block; max-width: 100%; }
 .credits dd a { color: var(--white); text-underline-offset: .18em; }
 .credits dd a:hover { color: var(--yellow); }
 
-/* ---------- Weekly ---------- */
+/* ---------- The week ---------- */
 
-.weekly__head {
+.week__head {
   display: grid;
   grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
   gap: clamp(1.5rem, 6vw, 6rem);
   align-items: end;
 }
-.weekly__head p { color: var(--steel); max-width: var(--measure); }
-.weekly__head a { color: var(--black); font-weight: 700; text-underline-offset: .18em; }
-.weekly__head a:hover { background: var(--yellow); }
+.week__head p { color: var(--steel); max-width: var(--measure); }
 
-.nights {
-  width: 100%;
-  margin-top: clamp(2rem, 5vw, 3.5rem);
-  border-collapse: collapse;
-  text-align: left;
-}
-.nights caption { position: absolute; left: -999rem; }
-.nights thead th {
-  font-weight: 600;
-  font-size: .95rem;
-  color: var(--steel);
-  padding: 0 1rem .6rem 0;
-  border-bottom: 3px solid var(--black);
-}
-.nights tbody th, .nights tbody td {
-  padding: 1.15rem 1rem 1rem 0;
+.nights { margin-top: clamp(2rem, 5vw, 3.5rem); border-top: 3px solid var(--black); }
+.night {
+  display: grid;
+  grid-template-columns: clamp(9rem, 16vw, 13rem) minmax(0, 5fr) minmax(0, 6fr);
+  gap: clamp(1.25rem, 3vw, 2.5rem);
+  align-items: center;
+  padding: 1.25rem 0;
   border-bottom: 1px solid var(--rule-light);
-  vertical-align: baseline;
 }
-.nights tbody th {
+.night__day {
   font-family: var(--display);
   font-weight: 900;
-  font-size: clamp(2.2rem, 5vw, 4rem);
-  line-height: .9;
+  font-size: clamp(2.6rem, 6vw, 5rem);
+  line-height: .86;
   text-transform: uppercase;
-  width: 30%;
 }
-.nights__what { font-weight: 700; font-size: 1.2rem; width: 30%; }
-.nights__note { color: var(--steel); }
-.nights tbody tr:hover th { background: linear-gradient(var(--yellow), var(--yellow)) no-repeat 0 62% / 100% 38%; }
+.night__name { font-weight: 700; font-size: 1.25rem; margin-top: .5rem; }
+.night__note { color: var(--steel); max-width: 30rem; }
 
-/* ---------- Listen ---------- */
-
-.listen__grid {
+/* Photo and clip frames. A frame shows its label until its file exists. */
+.shot {
+  position: relative;
+  background: #e6e6e1;
+  color: var(--steel);
   display: grid;
-  grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
-  gap: clamp(2rem, 6vw, 6rem);
-  align-items: start;
+  place-items: center;
+  text-align: center;
+  font-size: .9rem;
+  line-height: 1.3;
+  padding: .75rem;
+  overflow: hidden;
 }
-.listen .title { color: var(--yellow); }
-.listen__links { border-bottom: 1px solid var(--rule-dark); }
-.listen__links a {
-  display: grid;
-  grid-template-columns: 1fr auto;
-  gap: 1rem;
-  align-items: baseline;
-  padding: 1.2rem 0 1.1rem;
-  border-top: 1px solid var(--rule-dark);
-  text-decoration: none;
+.shot--night { aspect-ratio: 4 / 5; }
+.shot--clip  { aspect-ratio: 9 / 16; background: #1c1c1a; color: var(--smoke); }
+.shot img, .shot video {
+  position: absolute; inset: 0;
+  width: 100%; height: 100%;
+  object-fit: cover;
 }
-.listen__links strong {
-  font-family: var(--display);
-  font-weight: 800;
-  font-size: clamp(1.8rem, 3vw, 2.5rem);
-  line-height: 1;
-  text-transform: uppercase;
-  display: block;
-}
-.listen__links span { color: var(--smoke); }
-.listen__links em { font-style: normal; font-weight: 700; color: var(--yellow); white-space: nowrap; }
-.listen__links a:hover strong { color: var(--yellow); }
 
-.offdecks {
-  margin-top: clamp(3rem, 7vw, 5rem);
-  padding-top: 1.5rem;
-  border-top: 3px solid var(--white);
-  font-size: clamp(1.15rem, 1.9vw, 1.4rem);
-  line-height: 1.45;
-  max-width: 46rem;
+.week__notes {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem clamp(1.5rem, 4vw, 3rem);
+  margin-top: 2rem;
+}
+.week__notes strong { display: block; }
+.week__notes span { color: var(--steel); }
+.week__notes a { color: var(--black); text-underline-offset: .18em; }
+.week__notes a:hover { background: var(--yellow); }
+
+/* ---------- Clips ---------- */
+
+.clips .title { color: var(--yellow); }
+.clips__row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(.75rem, 2vw, 1.5rem);
+  margin-top: clamp(2rem, 5vw, 3.5rem);
+  max-width: 62rem;
 }
 
 /* ---------- Book ---------- */
@@ -423,9 +412,15 @@ img { display: block; max-width: 100%; }
 @media (max-width: 54rem) {
   .hero__grid,
   .story__grid,
-  .weekly__head,
-  .listen__grid,
+  .week__head,
+  .week__notes,
   .book__grid { grid-template-columns: minmax(0, 1fr); }
+
+  .night { grid-template-columns: 6.5rem minmax(0, 1fr); align-items: start; }
+  .night .shot { grid-row: 1 / span 2; }
+  .night > div:nth-child(2) { align-self: end; }
+  .night__note { grid-column: 2; align-self: start; }
+  .clips__row { gap: .5rem; }
 
   .top__nav a:not(.top__book) { display: none; }
 
@@ -436,12 +431,6 @@ img { display: block; max-width: 100%; }
   .pass-wrap { --hang: 5rem; --strap: 9rem; width: min(17rem, 72vw); margin: 0 auto; }
 
   .credits div { grid-template-columns: minmax(0, 1fr); gap: .2rem; }
-
-  .nights thead { position: absolute; left: -999rem; }
-  .nights tbody tr { display: block; padding: 1.1rem 0 1rem; border-bottom: 1px solid var(--rule-light); }
-  .nights tbody th, .nights tbody td { display: block; width: auto; padding: 0; border: 0; }
-  .nights__what { margin-top: .5rem; }
-  .nights tbody tr:first-child { border-top: 3px solid var(--black); }
 }
 
 @media (prefers-reduced-motion: reduce) {

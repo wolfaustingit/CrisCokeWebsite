@@ -1,6 +1,6 @@
 # CrisCokeWebsite
 
-One-page website for DJ Cris Coke, official Ruff Ryders tour DJ, Houston TX.
+One-page website for DJ Cris Coke, resident DJ and promoter at Porky's Backyard.
 
 Plain HTML and CSS. No build step: open `index.html` in a browser to view it.
 
@@ -12,30 +12,17 @@ Plain HTML and CSS. No build step: open `index.html` in a browser to view it.
 - `images/` – photos go here
 - `favicon.svg` – browser tab icon
 
-## Adding his photo
+## Adding photos and clips
 
-Save a portrait photo as `images/cris-portrait.jpg` (taller than wide, about 800 x 1000 px).
-It appears inside the tour pass at the top of the page in place of the "CC" monogram.
-Nothing else needs to change.
+File names and sizes are listed in `images/README.md`. Drop a file in with the right name and it
+replaces the "needed" label on the page. Nothing else needs to change.
 
 ## Before this goes live
 
-The copy was written from public sources. Have Cris confirm each of these lines:
-
-| Line on the site | Where it came from |
-| --- | --- |
-| Official Ruff Ryders tour DJ; DMX road manager and backup DJ | His X bio (@cris_coke) |
-| Signed by DMX; official Cîroc Boyz DJ; moved from South Carolina to Texas | His Facebook page intro (CrisCokeRR) |
-| DMX tribute concert at Wildcatter Saloon, Katy, May 2021, with Drag-On | Houston Chronicle |
-| Guest mix on Ruff Ryders Radio, January 2023 | Podomatic episode page |
-| Muay Thai fighter and coach, anime artist, founder of CloverCon | His X bio and event listings |
-| Monday, Wednesday, Saturday and Latin Night at Porky's Backyard | Porky's event listings, December 2026 |
-| Booking email DjCrisCoke@gmail.com | His YouTube channel description |
-
-Still to add once Cris supplies them (marked with comments in `index.html`):
-
-- Tour history: years, artists, cities
-- Photo gallery
+- Fill every photo and clip frame, or delete the unused frames from `index.html`.
+- Have Cris confirm the career lines. They come from his own X and Facebook bios, the Houston
+  Chronicle (DMX tribute concert, Katy, May 2021), and a Ruff Ryders Radio episode page (January 2023).
+- Confirm the contact line: it invites bands, DJs and promoters to email DjCrisCoke@gmail.com.
 
 ## Publishing
 
