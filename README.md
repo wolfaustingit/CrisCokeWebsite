@@ -7,10 +7,10 @@ Plain HTML and CSS. No build step: open `index.html` in a browser to view it.
 ## Files
 
 - `index.html` – all page content
-- `css/site.css` – all styles; the five colors are set at the top
+- `css/site.css` – all styles; colors are set at the top (ink, off-white, one amber accent)
 - `logo.png`, `favicon.svg` – the CC patch logo (the live version is drawn in `index.html`)
-- `fonts/` – Grenze Gotisch, Sofia Sans Extra Condensed and Sofia Sans (SIL Open Font License), self-hosted
-- `images/` – hero portrait, DJ booth, dance floor
+- `fonts/` – Grenze Gotisch and Sofia Sans (SIL Open Font License), self-hosted
+- `images/` – DJ booth hero, portrait, dance floor
 - `media/` – the three clips and the poster frame for Cris's video
 
 ## Where the photos and clips came from
@@ -26,7 +26,15 @@ All from Porky's own reels in the marketing shared drive:
 
 The two night clips are muted. To swap a clip or photo, replace the file and keep the name.
 
+## Mix player
+
+The bar at the bottom loads the Ruff Ryders Radio episode from Podomatic when someone presses play.
+To feature a different mix, change the `data-src` on the iframe near the end of `index.html`
+to a Mixcloud, SoundCloud or Podomatic embed link.
+
 ## Before this goes live
+
+- Press play on the mix bar on the live site and confirm the Podomatic player loads.
 
 - Watch "A word from Cris" with sound. It was recorded as a zydeco promo and may mention a date.
 - Have Cris confirm the four lines under "Road tested" and the contact line.
