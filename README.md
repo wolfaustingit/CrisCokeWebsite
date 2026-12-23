@@ -7,22 +7,30 @@ Plain HTML and CSS. No build step: open `index.html` in a browser to view it.
 ## Files
 
 - `index.html` – all page content
-- `css/site.css` – all styles
-- `fonts/` – Sofia Sans (SIL Open Font License), self-hosted
-- `images/` – photos go here
-- `favicon.svg` – browser tab icon
+- `css/site.css` – all styles; the color for each night is set at the top
+- `logo.svg`, `favicon.svg` – the record mark (a record cut into a C, one ring per weekly night)
+- `fonts/` – Unbounded and Sofia Sans (SIL Open Font License), self-hosted
+- `images/` – hero portrait, DJ booth, dance floor
+- `media/` – the three clips and the poster frame for Cris's video
 
-## Adding photos and clips
+## Where the photos and clips came from
 
-File names and sizes are listed in `images/README.md`. Drop a file in with the right name and it
-replaces the "needed" label on the page. Nothing else needs to change.
+All from Porky's own reels in the marketing shared drive:
+
+| On the site | Source reel |
+| --- | --- |
+| Hero portrait, "A word from Cris" clip (with sound) | Cris Zydeco Promo.mp4 |
+| Zydeco Saturday clip, DJ booth photo, dance floor photo | Zydeco Recap.mp4 |
+| Latin Night clip | Latin Promo Dec 11.mp4 |
+
+The two night clips are muted. To swap a clip or photo, replace the file and keep the name.
 
 ## Before this goes live
 
-- Fill every photo and clip frame, or delete the unused frames from `index.html`.
-- Have Cris confirm the career lines. They come from his own X and Facebook bios, the Houston
-  Chronicle (DMX tribute concert, Katy, May 2021), and a Ruff Ryders Radio episode page (January 2023).
-- Confirm the contact line: it invites bands, DJs and promoters to email DjCrisCoke@gmail.com.
+- Watch "A word from Cris" with sound. It was recorded as a zydeco promo and may mention a date.
+- Have Cris confirm the four lines under "Road tested" and the contact line.
+- "Reserve a table" points to porkysbackyard.com. Change it to the booking page if there is a direct link.
+- Karaoke, Throwback Thursday and R&B Sunday have no clip yet.
 
 ## Publishing
 

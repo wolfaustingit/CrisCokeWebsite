@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Cris Coke record mark">
+  <!-- A record cut into the letter C. One ring per weekly night. -->
+  <g fill="none" stroke-width="6" transform="rotate(35 50 50)">
+    <circle cx="50" cy="50" r="45" pathLength="360" stroke-dasharray="290 70" stroke="#ff3d8b"/>
+    <circle cx="50" cy="50" r="37" pathLength="360" stroke-dasharray="290 70" stroke="#ff8a1f"/>
+    <circle cx="50" cy="50" r="29" pathLength="360" stroke-dasharray="290 70" stroke="#f2362d"/>
+    <circle cx="50" cy="50" r="21" pathLength="360" stroke-dasharray="290 70" stroke="#ffc530"/>
+    <circle cx="50" cy="50" r="13" pathLength="360" stroke-dasharray="290 70" stroke="#7b5cff"/>
+  </g>
+  <circle cx="50" cy="50" r="4" fill="#fff4e0"/>
+</svg>

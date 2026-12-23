@@ -4,13 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>DJ Cris Coke | Resident DJ and promoter at Porky's Backyard, Houston</title>
-  <meta name="description" content="DJ Cris Coke is the resident DJ and promoter at Porky's Backyard. Karaoke Wednesday, Throwback Thursday, Latin Night, Zydeco Saturday, and R&amp;B Sunday.">
-  <meta name="theme-color" content="#ffd000">
-  <meta property="og:title" content="DJ Cris Coke | Resident DJ and promoter at Porky's Backyard">
-  <meta property="og:description" content="Music at Porky's Backyard, Wednesday through Sunday. No cover.">
+  <meta name="description" content="DJ Cris Coke runs the nights at Porky's Backyard: Karaoke Wednesday, Throwback Thursday, Latin Night, Zydeco Saturday, and R&amp;B Sunday. No cover.">
+  <meta name="theme-color" content="#160a33">
+  <meta property="og:title" content="DJ Cris Coke | Porky's Backyard">
+  <meta property="og:description" content="Five nights of music at Porky's Backyard. No cover.">
   <meta property="og:type" content="website">
+  <meta property="og:image" content="images/cris-hero.jpg">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="preload" href="fonts/sofia-sans-extra-condensed-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/unbounded-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/site.css">
   <script type="application/ld+json">
   {
@@ -33,141 +34,150 @@
   </script>
 </head>
 <body>
+  <!-- The record mark, defined once and reused. One ring per weekly night. -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="mark" viewBox="0 0 100 100">
+      <g fill="none" stroke-width="6" transform="rotate(35 50 50)">
+        <circle cx="50" cy="50" r="45" pathLength="360" stroke-dasharray="290 70" stroke="#ff3d8b"/>
+        <circle cx="50" cy="50" r="37" pathLength="360" stroke-dasharray="290 70" stroke="#ff8a1f"/>
+        <circle cx="50" cy="50" r="29" pathLength="360" stroke-dasharray="290 70" stroke="#f2362d"/>
+        <circle cx="50" cy="50" r="21" pathLength="360" stroke-dasharray="290 70" stroke="#ffc530"/>
+        <circle cx="50" cy="50" r="13" pathLength="360" stroke-dasharray="290 70" stroke="#7b5cff"/>
+      </g>
+      <circle cx="50" cy="50" r="4" fill="#fff4e0"/>
+    </symbol>
+  </svg>
+
   <a class="skip" href="#week">Skip to content</a>
 
-  <header class="hero">
+  <header class="hero" id="top">
     <div class="top">
-      <a class="top__name" href="#top" id="top">DJ Cris Coke</a>
-      <nav class="top__nav" aria-label="Sections">
-        <a href="#week">The week</a>
-        <a href="#clips">Clips</a>
-        <a href="#story">Story</a>
-        <a class="top__book" href="#contact">Contact Cris</a>
-      </nav>
+      <a class="brand" href="#top" aria-label="DJ Cris Coke, back to top">
+        <svg aria-hidden="true"><use href="#mark"/></svg><span>Cris Coke</span>
+      </a>
+      <a class="btn btn--line" href="#contact">Contact</a>
     </div>
 
-    <div class="hero__grid">
-      <div>
-        <h1 class="hero__name" aria-label="Cris Coke"><span>Cris</span> <span>Coke</span></h1>
-        <p class="hero__say">Resident DJ and promoter at Porky&rsquo;s Backyard. Music Wednesday through Sunday.</p>
-        <div class="hero__actions">
-          <a class="btn btn--solid" href="#week">See the week</a>
-          <a class="btn btn--line" href="#contact">Contact Cris</a>
-        </div>
-      </div>
+    <div class="hero__photo">
+      <img src="images/cris-hero.jpg" alt="DJ Cris Coke at Porky's Backyard" width="1000" height="1500">
+    </div>
+    <svg class="record" aria-hidden="true"><use href="#mark"/></svg>
 
-      <!-- Tour pass. Shows his photo once images/cris-portrait.jpg exists (portrait, about 800 x 1000). -->
-      <div class="pass-col" aria-hidden="true">
-      <div class="pass-wrap">
-        <div class="pass">
-          <div class="pass__photo">
-            <span class="pass__mono">CC</span>
-            <img src="images/cris-portrait.jpg" alt="" onerror="this.remove()">
-          </div>
-          <p class="pass__access">All access</p>
-          <dl class="pass__rows">
-            <div><dt>House</dt><dd>Porky&rsquo;s Backyard</dd></div>
-            <div><dt>Role</dt><dd>DJ and promoter</dd></div>
-            <div><dt>Nights</dt><dd>Wed to Sun</dd></div>
-          </dl>
-        </div>
-      </div>
+    <div class="hero__copy">
+      <h1 class="hero__name" aria-label="Cris Coke"><span>Cris</span><span>Coke</span></h1>
+      <p class="hero__role">Resident DJ and promoter at <b>Porky&rsquo;s Backyard</b>.</p>
+      <div class="hero__actions">
+        <a class="btn btn--fill" href="#week">See the nights</a>
+        <a class="btn btn--line" href="#contact">Contact Cris</a>
       </div>
     </div>
   </header>
 
   <main>
-    <section class="band band--white week" id="week">
+    <section class="week" id="week">
       <div class="week__head">
-        <h2 class="title">The week at Porky&rsquo;s</h2>
-        <p>Cris books and runs the entertainment at Porky&rsquo;s Backyard. Pick a night and come out.</p>
+        <h2 class="h2">Five nights</h2>
+        <p>Every week at Porky&rsquo;s</p>
       </div>
 
-      <!-- Each night takes one photo. File names are in images/README.md. -->
-      <ul class="nights">
-        <li class="night">
-          <div class="shot shot--night">Photo needed: karaoke night<img src="images/night-wednesday.jpg" alt="Karaoke night at Porky's Backyard" onerror="this.remove()"></div>
-          <div><h3 class="night__day">Wednesday</h3><p class="night__name">Karaoke</p></div>
-          <p class="night__note">Cris hosts and runs the booth. Bring a song.</p>
+      <ul class="posters">
+        <li class="poster poster--wed">
+          <p class="poster__day">Wed</p>
+          <svg class="poster__art" viewBox="0 0 200 100" preserveAspectRatio="xMidYMid meet" aria-hidden="true" fill="#160a33">
+            <rect x="14" y="38" width="12" height="24" rx="6"/><rect x="34" y="22" width="12" height="56" rx="6"/><rect x="54" y="8" width="12" height="84" rx="6"/><rect x="74" y="30" width="12" height="40" rx="6"/><rect x="94" y="14" width="12" height="72" rx="6"/><rect x="114" y="34" width="12" height="32" rx="6"/><rect x="134" y="4" width="12" height="92" rx="6"/><rect x="154" y="26" width="12" height="48" rx="6"/><rect x="174" y="40" width="12" height="20" rx="6"/>
+          </svg>
+          <div><h3 class="poster__name">Karaoke</h3><p class="poster__when">Cris hosts. Bring a song.</p></div>
         </li>
-        <li class="night">
-          <div class="shot shot--night">Photo needed: Throwback Thursday<img src="images/night-thursday.jpg" alt="Throwback Thursday at Porky's Backyard" onerror="this.remove()"></div>
-          <div><h3 class="night__day">Thursday</h3><p class="night__name">Throwback Thursday</p></div>
-          <p class="night__note">The songs you already know every word to.</p>
+        <li class="poster poster--thu">
+          <p class="poster__day">Thu</p>
+          <svg class="poster__art" viewBox="0 0 200 100" preserveAspectRatio="xMidYMid meet" aria-hidden="true" fill="none" stroke="#160a33" stroke-width="7">
+            <rect x="24" y="10" width="152" height="80" rx="10"/><circle cx="70" cy="48" r="15"/><circle cx="130" cy="48" r="15"/><path d="M85 48h30M52 90l8-16h80l8 16"/>
+          </svg>
+          <div><h3 class="poster__name">Throwback Thursday</h3><p class="poster__when">The hits you grew up on.</p></div>
         </li>
-        <li class="night">
-          <div class="shot shot--night">Photo needed: Latin Night<img src="images/night-friday.jpg" alt="Latin Night at Porky's Backyard" onerror="this.remove()"></div>
-          <div><h3 class="night__day">Friday</h3><p class="night__name">Latin Night</p></div>
-          <p class="night__note">Second and fourth Fridays of the month.</p>
+        <li class="poster poster--fri">
+          <p class="poster__day">Fri</p>
+          <svg class="poster__art" viewBox="0 0 200 100" preserveAspectRatio="xMidYMid meet" aria-hidden="true" fill="#160a33">
+            <path d="M100 4l10 30 30-10-10 30 30 10-30 10 10 30-30-10-10 30-10-30-30 10 10-30-30-10 30-10-10-30 30 10z" transform="translate(0 -6) scale(1 .88)"/>
+            <circle cx="100" cy="50" r="13" fill="#f2362d"/>
+          </svg>
+          <div><h3 class="poster__name">Latin Night</h3><p class="poster__when">2nd and 4th Fridays.</p></div>
         </li>
-        <li class="night">
-          <div class="shot shot--night">Photo needed: Zydeco Saturday<img src="images/night-saturday.jpg" alt="Zydeco Saturday at Porky's Backyard" onerror="this.remove()"></div>
-          <div><h3 class="night__day">Saturday</h3><p class="night__name">Zydeco Saturday</p></div>
-          <p class="night__note">Zydeco every Saturday night.</p>
+        <li class="poster poster--sat">
+          <p class="poster__day">Sat</p>
+          <svg class="poster__art" viewBox="0 0 200 100" preserveAspectRatio="xMidYMid meet" aria-hidden="true" fill="none" stroke="#160a33" stroke-width="7" stroke-linejoin="round">
+            <path d="M40 8l-18 14 18 14-18 14 18 14-18 14 18 14M70 8l-18 14 18 14-18 14 18 14-18 14 18 14M100 8l-18 14 18 14-18 14 18 14-18 14 18 14M130 8l-18 14 18 14-18 14 18 14-18 14 18 14M160 8l-18 14 18 14-18 14 18 14-18 14 18 14M190 8l-18 14 18 14-18 14 18 14-18 14 18 14"/>
+          </svg>
+          <div><h3 class="poster__name">Zydeco Saturday</h3><p class="poster__when">Every Saturday.</p></div>
         </li>
-        <li class="night">
-          <div class="shot shot--night">Photo needed: R&amp;B Sunday<img src="images/night-sunday.jpg" alt="R&amp;B Sunday at Porky's Backyard" onerror="this.remove()"></div>
-          <div><h3 class="night__day">Sunday</h3><p class="night__name">R&amp;B Sunday</p></div>
-          <p class="night__note">R&amp;B to close out the weekend.</p>
+        <li class="poster poster--sun">
+          <p class="poster__day">Sun</p>
+          <svg class="poster__art" viewBox="0 0 200 100" preserveAspectRatio="xMidYMid meet" aria-hidden="true" fill="none" stroke="#160a33" stroke-width="6">
+            <circle cx="100" cy="50" r="44"/><circle cx="100" cy="50" r="31"/><circle cx="100" cy="50" r="18"/><circle cx="100" cy="50" r="5" fill="#160a33"/>
+          </svg>
+          <div><h3 class="poster__name">R&amp;B Sunday</h3><p class="poster__when">Close out the weekend.</p></div>
         </li>
       </ul>
 
-      <div class="week__notes">
-        <p><strong>No cover, any night</strong><span>Family friendly at all hours. <a href="https://porkysbackyard.com">Reserve a table</a> if you want a spot by the stage.</span></p>
-        <p><strong>Line dance Fridays</strong><span>First and third Fridays are line dance night with a different host.</span></p>
-        <p><strong>Porky&rsquo;s Backyard</strong><span>5131 Atascocita Rd, Humble, TX 77346. <a href="https://porkysbackyard.com">porkysbackyard.com</a></span></p>
+      <div class="week__foot">
+        <a class="btn btn--fill" href="https://porkysbackyard.com">Reserve a table</a>
+        <p><b>No cover. Family friendly.</b> Line dance takes the 1st and 3rd Fridays.</p>
       </div>
     </section>
 
-    <section class="band band--black clips" id="clips">
-      <h2 class="title">See the room move</h2>
-      <!-- Clips: vertical video, muted, 8 to 15 seconds each. File names are in images/README.md. -->
-      <div class="clips__row">
-        <div class="shot shot--clip">Clip needed<video src="media/clip-1.mp4" muted loop playsinline controls preload="metadata" onerror="this.remove()"></video></div>
-        <div class="shot shot--clip">Clip needed<video src="media/clip-2.mp4" muted loop playsinline controls preload="metadata" onerror="this.remove()"></video></div>
-        <div class="shot shot--clip">Clip needed<video src="media/clip-3.mp4" muted loop playsinline controls preload="metadata" onerror="this.remove()"></video></div>
+    <section class="room" id="room">
+      <h2 class="h2">In the room</h2>
+      <div class="reel">
+        <figure>
+          <video src="media/zydeco-saturday.mp4" autoplay muted loop playsinline preload="metadata" aria-label="Dancing at Zydeco Saturday"></video>
+          <figcaption>Zydeco Saturday</figcaption>
+        </figure>
+        <figure>
+          <video src="media/latin-night.mp4" autoplay muted loop playsinline preload="metadata" aria-label="Live band at Latin Night"></video>
+          <figcaption>Latin Night</figcaption>
+        </figure>
+        <figure>
+          <video src="media/cris-invite.mp4" poster="media/cris-invite-poster.jpg" controls playsinline preload="none" aria-label="Cris Coke inviting you to Porky's"></video>
+          <figcaption>A word from Cris</figcaption>
+        </figure>
+        <figure>
+          <img src="images/floor.jpg" alt="The dance floor at Porky's Backyard" loading="lazy" width="960" height="1200">
+          <figcaption>The floor</figcaption>
+        </figure>
       </div>
     </section>
 
-    <section class="band band--black story" id="story">
-      <div class="story__grid">
-        <div>
-          <h2 class="title">Years on the road. Now he runs the room.</h2>
-          <div class="story__copy">
-            <p>Cris Coke came up as an official Ruff Ryders tour DJ. He was signed by DMX and rode with him as road manager and backup DJ.</p>
-            <p>He&rsquo;s off the road now and in one place. As resident DJ and promoter at Porky&rsquo;s Backyard, he books the acts, builds the nights, and plays them, from hip-hop and R&amp;B to Latin and zydeco.</p>
-            <p>Off the decks he coaches Muay Thai at Elite MMA Atascocita.</p>
-          </div>
-        </div>
-
-        <dl class="credits">
-          <div><dt>Ruff Ryders</dt><dd>Official tour DJ</dd></div>
-          <div><dt>DMX</dt><dd>Signed by X. Road manager and backup DJ.</dd></div>
-          <div><dt>DMX tribute concert</dt><dd>Wildcatter Saloon, Katy, May 2021, with <span class="nb">Drag-On</span>. <a href="https://www.houstonchronicle.com/neighborhood/katy/article/Ruff-Ryders-hip-hop-artists-to-perform-at-DMX-16118905.php">Houston Chronicle coverage</a></dd></div>
-          <div><dt>Ruff Ryders Radio</dt><dd>Guest mix, January 2023. <a href="https://www.podomatic.com/podcasts/info29667/episodes/2023-01-21T12_10_39-08_00">Play the mix</a></dd></div>
-        </dl>
+    <section class="story" id="story">
+      <div class="story__photo">
+        <img src="images/booth.jpg" alt="The DJ booth at Porky's Backyard" loading="lazy" width="960" height="1200">
+      </div>
+      <div>
+        <h2 class="h2">Road tested</h2>
+        <ul class="facts">
+          <li>Official Ruff Ryders tour DJ</li>
+          <li>Road manager and backup DJ for DMX</li>
+          <li>Books and runs the nights at Porky&rsquo;s Backyard</li>
+          <li>Muay Thai coach at Elite MMA Atascocita</li>
+        </ul>
       </div>
     </section>
 
-    <section class="band band--yellow book" id="contact">
-      <div class="book__grid">
-        <h2 class="title">Contact Cris</h2>
-        <div>
-          <p class="lede">Bands, DJs, and promoters: to play Porky&rsquo;s or pitch a night, email Cris.</p>
-          <a class="book__mail" href="mailto:DjCrisCoke@gmail.com?subject=Porky%27s%20Backyard%20entertainment">DjCrisCoke@gmail.com</a>
-          <ul class="book__social" aria-label="Social accounts">
-            <li><a href="https://www.instagram.com/cris_coke_mma/">Instagram</a></li>
-            <li><a href="https://www.facebook.com/CrisCokeRR/">Facebook</a></li>
-            <li><a href="https://porkysbackyard.com">Porky&rsquo;s Backyard</a></li>
-          </ul>
-        </div>
+    <section class="contact" id="contact">
+      <h2 class="h2">Get Cris</h2>
+      <p>Bands, DJs, and promoters: pitch a night or ask about playing Porky&rsquo;s.</p>
+      <a class="contact__mail" href="mailto:DjCrisCoke@gmail.com?subject=Porky%27s%20Backyard%20entertainment">DjCrisCoke@gmail.com</a>
+      <div class="contact__links">
+        <a class="btn" href="https://www.instagram.com/cris_coke_mma/">Instagram</a>
+        <a class="btn" href="https://www.facebook.com/CrisCokeRR/">Facebook</a>
+        <a class="btn" href="https://porkysbackyard.com">Porky&rsquo;s Backyard</a>
       </div>
+      <p class="contact__where">5131 Atascocita Rd, Humble, TX 77346</p>
     </section>
   </main>
 
   <footer class="foot">
-    <p>&copy; 2026 DJ Cris Coke. Porky&rsquo;s Backyard, Houston, Texas.</p>
-    <p><a href="#top">Back to top</a></p>
+    <svg aria-hidden="true"><use href="#mark"/></svg>
+    <p>&copy; 2026 DJ Cris Coke</p>
   </footer>
 </body>
 </html>
