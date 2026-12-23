@@ -16,7 +16,7 @@ Plain HTML and CSS. No build step: open `index.html` in a browser to view it.
 
 | Night | File |
 | --- | --- |
-| Wednesday | `images/night-wed.jpg` (placeholder: a band on Porky's stage, not karaoke) |
+| Wednesday | `media/night-wed.mp4` |
 | Thursday | `media/night-thu.mp4` |
 | Friday | `media/night-fri.mp4` |
 | Saturday | `media/night-sat.mp4` |
@@ -40,6 +40,14 @@ from Podomatic; to change it, edit `data-mix` on the iframe near the end of the 
 - Have Cris confirm the four About lines, the contact line, and that the hero photo is him.
 - "Reserve a table" points to porkysbackyard.com. Change it to the booking page if there is a direct link.
 
-## Publishing
+## Publishing on Cloudflare Pages
 
-GitHub Pages can serve this repo as is: Settings > Pages > Deploy from a branch > `main`, folder `/ (root)`.
+Plain HTML, CSS and a little JavaScript, so there is nothing to build.
+
+- Framework preset: None
+- Build command: leave blank
+- Build output directory: `/`
+- Production branch: `main`
+
+Once the domain is set, change `og:image` near the top of `index.html` to the full address
+(for example `https://yourdomain.com/images/hero.jpg`) so shared links show the photo.
