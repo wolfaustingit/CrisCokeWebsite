@@ -6,45 +6,39 @@ Plain HTML and CSS. No build step: open `index.html` in a browser to view it.
 
 ## Files
 
-- `index.html` – all page content
+- `index.html` – all page content, plus a short script for the night picker and player
 - `css/site.css` – all styles; colors are set at the top (ink, off-white, one amber accent)
-- `logo.png`, `favicon.svg` – the CC patch logo (the live version is drawn in `index.html`)
 - `fonts/` – Grenze Gotisch and Sofia Sans (SIL Open Font License), self-hosted
-- `images/` – DJ booth hero, portrait, dance floor
-- `media/` – the three clips and the poster frame for Cris's video
+- `images/`, `media/` – photos and clips
+- `logo.png`, `favicon.svg` – the CC mark
 
-## Where the photos and clips came from
+## Swapping a night's picture
 
-All from Porky's own reels in the marketing shared drive:
-
-| On the site | Source reel |
+| Night | File |
 | --- | --- |
-| Hero portrait | Photo Austin supplied (cropped from a phone screenshot; replace with the original file when available) |
-| "A word from Cris" clip (with sound) | Cris Zydeco Promo.mp4 |
-| Zydeco Saturday clip, DJ booth photo, dance floor photo | Zydeco Recap.mp4 |
-| Latin Night clip | Latin Promo Dec 11.mp4 |
+| Wednesday | `images/night-wed.jpg` (placeholder: a band on Porky's stage, not karaoke) |
+| Thursday | `media/night-thu.mp4` |
+| Friday | `media/night-fri.mp4` |
+| Saturday | `media/night-sat.mp4` |
+| Sunday | `media/night-sun.mp4` |
 
-The two night clips are muted. To swap a clip or photo, replace the file and keep the name.
+Each clip has a matching `.jpg` that shows while it loads. Replace both and keep the names.
+Raw footage is in the marketing drive under Porky's General: Karaoke, Latin Night, Zydeco, Cris Coke.
 
-## Mix player
+## Adding the music
 
-The bar at the bottom loads the Ruff Ryders Radio episode from Podomatic when someone presses play.
-To feature a different mix, change the `data-src` on the iframe near the end of `index.html`
-to a Mixcloud, SoundCloud or Podomatic embed link.
-
-## Night samples
-
-Each night except Wednesday has a hidden "Play a sample" button. Paste an embed link (Spotify, Apple Music,
-Mixcloud or SoundCloud) into that night's `data-sample=""` in `index.html` and the button appears.
+Each night except Wednesday has a record that spins when pressed and says "Sample coming soon".
+Paste a Spotify, Apple Music, Mixcloud or SoundCloud embed link into that night's `data-sample=""`
+in `index.html` and it plays instead. The bar at the bottom starts on the Ruff Ryders Radio mix
+from Podomatic; to change it, edit `data-mix` on the iframe near the end of the file.
 
 ## Before this goes live
 
-- Press play on the mix bar on the live site and confirm the Podomatic player loads.
-
+- Add the four samples.
+- Press play on the bottom bar on the live site and confirm the Podomatic player loads.
 - Watch "A word from Cris" with sound. It was recorded as a zydeco promo and may mention a date.
-- Have Cris confirm the four lines under "Road tested" and the contact line.
+- Have Cris confirm the four About lines, the contact line, and that the hero photo is him.
 - "Reserve a table" points to porkysbackyard.com. Change it to the booking page if there is a direct link.
-- Karaoke, Throwback Thursday and R&B Sunday have no clip yet.
 
 ## Publishing
 

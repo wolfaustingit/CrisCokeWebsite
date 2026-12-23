@@ -9,7 +9,7 @@
   <meta property="og:title" content="DJ Cris Coke | Porky's Backyard">
   <meta property="og:description" content="Ruff Ryders tour DJ. Five nights a week at Porky's Backyard. No cover.">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="images/hero-booth.jpg">
+  <meta property="og:image" content="images/hero.jpg">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preload" href="fonts/grenze-gotisch-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/site.css">
@@ -26,27 +26,31 @@
   </script>
 </head>
 <body>
-  <!-- Logo patch, defined once and reused -->
+  <!-- Shared drawings: the CC mark and the record used for each night's sample button -->
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-    <symbol id="patch" viewBox="0 0 200 200">
-      <circle cx="100" cy="100" r="97" fill="#0f1012" stroke="#efece6" stroke-width="4"/>
-      <circle cx="100" cy="100" r="62" fill="none" stroke="#e0a63f" stroke-width="3"/>
-      <path id="patch-arc" d="M22 100a78 78 0 1 1 156 0a78 78 0 1 1 -156 0" fill="none"/>
-      <text font-family="Sofia Sans, Arial, sans-serif" font-weight="800" font-size="17" fill="#efece6" letter-spacing="2">
-        <textPath href="#patch-arc" textLength="478">DJ CRIS COKE &#9733; PORKY&#8217;S BACKYARD &#9733; HOUSTON TX &#9733;</textPath>
-      </text>
-      <text x="100" y="128" text-anchor="middle" font-family="Grenze Gotisch, serif" font-weight="900" font-size="84" fill="#e0a63f">CC</text>
+    <symbol id="mark" viewBox="0 0 100 100">
+      <circle cx="50" cy="50" r="47" fill="#0f1012" stroke="#efece6" stroke-width="3"/>
+      <text x="50" y="68" text-anchor="middle" font-family="Grenze Gotisch, serif" font-weight="800" font-size="56" fill="#e0a63f">CC</text>
+    </symbol>
+    <symbol id="vinyl" viewBox="0 0 200 200">
+      <circle cx="100" cy="100" r="99" fill="#08080a"/>
+      <g fill="none" stroke="#2c2d32" stroke-width="1.2"><circle cx="100" cy="100" r="92"/><circle cx="100" cy="100" r="85"/><circle cx="100" cy="100" r="78"/><circle cx="100" cy="100" r="71"/><circle cx="100" cy="100" r="64"/><circle cx="100" cy="100" r="57"/><circle cx="100" cy="100" r="50"/></g>
+      <path d="M100 100 58 10A99 99 0 0 1 98 1ZM100 100l42 90a99 99 0 0 1-40 9Z" fill="#fff" opacity=".09"/>
+      <circle cx="100" cy="100" r="40" fill="#e0a63f"/>
+      <text x="100" y="95" text-anchor="middle" font-family="Grenze Gotisch, serif" font-weight="800" font-size="34" fill="#0f1012">CC</text>
+      <circle cx="100" cy="106" r="4.5" fill="#0f1012"/>
+      <path d="M78 119h44M84 126h32" stroke="#0f1012" stroke-width="2.4"/>
     </symbol>
   </svg>
 
   <a class="skip" href="#week">Skip to content</a>
 
   <header class="hero" id="top">
-    <img class="hero__img" src="images/hero-booth.jpg" alt="DJ Cris Coke on the mic at the decks" width="1080" height="1620">
+    <img class="hero__img" src="images/hero.jpg" alt="DJ Cris Coke on the mic at the decks" width="1512" height="2100">
     <div class="top">
-      <a href="#top" aria-label="DJ Cris Coke, back to top"><svg class="logo" aria-hidden="true"><use href="#patch"/></svg></a>
+      <a class="top__mark" href="#top" aria-label="DJ Cris Coke, back to top"><svg aria-hidden="true"><use href="#mark"/></svg></a>
       <nav aria-label="Sections">
-        <a href="#week">The week</a><a href="#clips">Clips</a><a href="#about">About</a><a href="#contact">Contact</a>
+        <a href="#week">Nights</a><a href="#about">About</a><a href="#contact">Contact</a>
       </nav>
     </div>
     <div class="hero__copy">
@@ -60,190 +64,228 @@
   </header>
 
   <main>
-    <section class="wrap" id="week">
-      <h2 class="h2">Pick a night</h2>
-      <p class="sub">Five nights a week at Porky&rsquo;s Backyard. No cover, family friendly.</p>
-
-      <!-- To switch on a night's "Play a sample" button, paste a Spotify, Apple Music, Mixcloud or
-           SoundCloud EMBED link into that night's data-sample="" below. Empty means no button. -->
-      <div class="tabs" role="tablist" aria-label="Nights of the week">
-        <button class="tab" role="tab" id="tab-wed" aria-controls="night-wed" type="button">Wed<small>Karaoke</small></button>
-        <button class="tab" role="tab" id="tab-thu" aria-controls="night-thu" type="button">Thu<small>Throwback</small></button>
-        <button class="tab" role="tab" id="tab-fri" aria-controls="night-fri" type="button">Fri<small>Latin Night</small></button>
-        <button class="tab" role="tab" id="tab-sat" aria-controls="night-sat" type="button">Sat<small>Zydeco</small></button>
-        <button class="tab" role="tab" id="tab-sun" aria-controls="night-sun" type="button">Sun<small>R&amp;B</small></button>
+    <!-- To give a night's record real music, paste a Spotify, Apple Music, Mixcloud or SoundCloud
+         EMBED link into its data-sample="". Left empty, the record spins and says "coming soon". -->
+    <section class="week" id="week">
+      <div class="week__head">
+        <h2 class="h2">Pick a night</h2>
+        <p>Every week at Porky&rsquo;s Backyard. No cover.</p>
       </div>
-
-      <article class="night" role="tabpanel" id="night-wed" aria-labelledby="tab-wed">
-        <div class="night__media"><img src="images/floor.jpg" alt="The floor at Porky's Backyard" loading="lazy"></div>
-        <div>
-          <h3 class="night__name">Karaoke Wednesday</h3>
-          <p class="night__time">7pm to 10pm</p>
-          <p class="night__text">MC Lah runs the mic. Bring a song.</p>
-          <ul class="night__who"><li>MC Lah</li></ul>
-          <p class="night__pick">You pick the songs.</p>
-          <a class="btn" href="https://porkysbackyard.com">Reserve a table</a>
+      <div class="stage">
+      <div class="tabs" role="tablist" aria-label="Nights of the week">
+        <button class="tab" role="tab" id="tab-wed" aria-controls="night-wed" type="button">Wed</button>
+        <button class="tab" role="tab" id="tab-thu" aria-controls="night-thu" type="button">Thu</button>
+        <button class="tab" role="tab" id="tab-fri" aria-controls="night-fri" type="button">Fri</button>
+        <button class="tab" role="tab" id="tab-sat" aria-controls="night-sat" type="button">Sat</button>
+        <button class="tab" role="tab" id="tab-sun" aria-controls="night-sun" type="button">Sun</button>
+      </div>
+      <article class="night" role="tabpanel" id="night-wed" aria-labelledby="tab-wed" hidden>
+        <div class="night__media"><img src="images/night-wed.jpg" alt="A singer on the mic on stage at Porky&rsquo;s Backyard"></div>
+        <div class="night__body">
+          <div class="night__copy">
+            <h3 class="night__name">Karaoke Wednesday</h3>
+            <p class="night__time">7pm to 10pm</p>
+            <p class="night__text">MC Lah runs the mic. You pick the songs.</p>
+            <a class="btn btn--glass" href="https://porkysbackyard.com">Reserve a table</a>
+          </div>
+          <div class="decide">
+            <svg viewBox="0 0 64 64" aria-hidden="true"><g transform="rotate(45 32 32)"><path d="M21 17a11 11 0 0 1 22 0v5H21Z" fill="#e0a63f"/><path d="M25 10v11M32 7v14M39 10v11M22 14.5h20" stroke="#0f1012" stroke-width="1.6"/><path d="M20 24.5h24v4.500H20Z" fill="#efece6"/><path d="M23.500 31.500h17L37 60h-10Z" fill="#e0a63f"/><path d="M32 37v6" stroke="#0f1012" stroke-width="2.600" stroke-linecap="round"/></g></svg>
+            <p>You decide!</p>
+          </div>
         </div>
       </article>
-      <article class="night" role="tabpanel" id="night-thu" aria-labelledby="tab-thu">
-        <div class="night__media"><img src="images/hero-booth.jpg" alt="Cris Coke at the decks" loading="lazy"></div>
-        <div>
-          <h3 class="night__name">Throwback Thursday</h3>
-          <p class="night__time">7pm to midnight</p>
-          <p class="night__text">The hits you grew up on, mixed by Cris and DJ Sensei.</p>
-          <ul class="night__who"><li>Cris Coke</li><li>DJ Sensei</li></ul>
-          <button class="btn btn--amber sample" type="button" data-sample="" data-title="Throwback Thursday sample" hidden><span class="play" aria-hidden="true"></span>Play a sample</button>
-          <a class="btn" href="https://porkysbackyard.com">Reserve a table</a>
+      <article class="night" role="tabpanel" id="night-thu" aria-labelledby="tab-thu" hidden>
+        <div class="night__media"><video src="media/night-thu.mp4" poster="media/night-thu.jpg" muted loop playsinline preload="none" aria-label="Hands on the turntables"></video></div>
+        <div class="night__body">
+          <div class="night__copy">
+            <h3 class="night__name">Throwback Thursday</h3>
+            <p class="night__time">7pm to midnight</p>
+            <p class="night__text">Cris and DJ Sensei on the hits you grew up on.</p>
+            <a class="btn btn--glass" href="https://porkysbackyard.com">Reserve a table</a>
+          </div>
+          <button class="record" type="button" data-sample="" data-title="Throwback Thursday" aria-pressed="false">
+            <svg class="record__disc" viewBox="0 0 200 200" aria-hidden="true"><use href="#vinyl"/></svg>
+            <svg class="record__arm" viewBox="0 0 60 120" aria-hidden="true"><circle cx="46" cy="14" r="9" fill="#efece6"/><path d="M46 14 40 78 20 104" fill="none" stroke="#efece6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="m24 98-9 14" stroke="#efece6" stroke-width="9" stroke-linecap="round"/></svg>
+            <span class="record__label">Play a sample</span>
+          </button>
         </div>
       </article>
-      <article class="night" role="tabpanel" id="night-fri" aria-labelledby="tab-fri">
-        <div class="night__media"><video src="media/latin-night.mp4" muted loop playsinline preload="metadata" aria-label="Latin Night at Porky's Backyard"></video></div>
-        <div>
-          <h3 class="night__name">Latin Night</h3>
-          <p class="night__time">7pm to 1am, 2nd and 4th Fridays</p>
-          <p class="night__text">Salsa lesson with DJ Executor from 7 to 8, then Latin music until 1am. Live bands some nights.</p>
-          <ul class="night__who"><li>DJ Executor</li><li>Salsa lesson at 7</li></ul>
-          <button class="btn btn--amber sample" type="button" data-sample="" data-title="Latin Night sample" hidden><span class="play" aria-hidden="true"></span>Play a sample</button>
-          <a class="btn" href="https://porkysbackyard.com">Reserve a table</a>
+      <article class="night" role="tabpanel" id="night-fri" aria-labelledby="tab-fri" hidden>
+        <div class="night__media"><video src="media/night-fri.mp4" poster="media/night-fri.jpg" muted loop playsinline preload="none" aria-label="A live band at Latin Night"></video></div>
+        <div class="night__body">
+          <div class="night__copy">
+            <h3 class="night__name">Latin Night</h3>
+            <p class="night__time">2nd and 4th Fridays, 7pm to 1am</p>
+            <p class="night__text">DJ Executor teaches salsa at 7, then plays Latin all night. Live bands some nights. 1st and 3rd Fridays are line dance.</p>
+            <a class="btn btn--glass" href="https://porkysbackyard.com">Reserve a table</a>
+          </div>
+          <button class="record" type="button" data-sample="" data-title="Latin Night" aria-pressed="false">
+            <svg class="record__disc" viewBox="0 0 200 200" aria-hidden="true"><use href="#vinyl"/></svg>
+            <svg class="record__arm" viewBox="0 0 60 120" aria-hidden="true"><circle cx="46" cy="14" r="9" fill="#efece6"/><path d="M46 14 40 78 20 104" fill="none" stroke="#efece6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="m24 98-9 14" stroke="#efece6" stroke-width="9" stroke-linecap="round"/></svg>
+            <span class="record__label">Play a sample</span>
+          </button>
         </div>
       </article>
-      <article class="night" role="tabpanel" id="night-sat" aria-labelledby="tab-sat">
-        <div class="night__media"><video src="media/zydeco-saturday.mp4" muted loop playsinline preload="metadata" aria-label="Dancing at Zydeco Saturday"></video></div>
-        <div>
-          <h3 class="night__name">Zydeco Saturday</h3>
-          <p class="night__time">7pm to 1am</p>
-          <p class="night__text">Cris on the decks every Saturday, with a live zydeco band at least once a month.</p>
-          <ul class="night__who"><li>Cris Coke</li><li>Live band monthly</li></ul>
-          <button class="btn btn--amber sample" type="button" data-sample="" data-title="Zydeco Saturday sample" hidden><span class="play" aria-hidden="true"></span>Play a sample</button>
-          <a class="btn" href="https://porkysbackyard.com">Reserve a table</a>
+      <article class="night" role="tabpanel" id="night-sat" aria-labelledby="tab-sat" hidden>
+        <div class="night__media"><video src="media/night-sat.mp4" poster="media/night-sat.jpg" muted loop playsinline preload="none" aria-label="Dancing at Zydeco Saturday"></video></div>
+        <div class="night__body">
+          <div class="night__copy">
+            <h3 class="night__name">Zydeco Saturday</h3>
+            <p class="night__time">7pm to 1am</p>
+            <p class="night__text">Cris on the decks, with a live zydeco band at least once a month.</p>
+            <a class="btn btn--glass" href="https://porkysbackyard.com">Reserve a table</a>
+          </div>
+          <button class="record" type="button" data-sample="" data-title="Zydeco Saturday" aria-pressed="false">
+            <svg class="record__disc" viewBox="0 0 200 200" aria-hidden="true"><use href="#vinyl"/></svg>
+            <svg class="record__arm" viewBox="0 0 60 120" aria-hidden="true"><circle cx="46" cy="14" r="9" fill="#efece6"/><path d="M46 14 40 78 20 104" fill="none" stroke="#efece6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="m24 98-9 14" stroke="#efece6" stroke-width="9" stroke-linecap="round"/></svg>
+            <span class="record__label">Play a sample</span>
+          </button>
         </div>
       </article>
-      <article class="night" role="tabpanel" id="night-sun" aria-labelledby="tab-sun">
-        <div class="night__media"><img src="images/cris-hero.jpg" alt="Cris Coke at Porky's Backyard" loading="lazy"></div>
-        <div>
-          <h3 class="night__name">R&amp;B Sunday</h3>
-          <p class="night__time">11am to 4pm</p>
-          <p class="night__text">Cris plays R&amp;B through the afternoon.</p>
-          <ul class="night__who"><li>Cris Coke</li></ul>
-          <button class="btn btn--amber sample" type="button" data-sample="" data-title="R&amp;B Sunday sample" hidden><span class="play" aria-hidden="true"></span>Play a sample</button>
-          <a class="btn" href="https://porkysbackyard.com">Reserve a table</a>
+      <article class="night" role="tabpanel" id="night-sun" aria-labelledby="tab-sun" hidden>
+        <div class="night__media"><video src="media/night-sun.mp4" poster="media/night-sun.jpg" muted loop playsinline preload="none" aria-label="A full house at Porky&rsquo;s Backyard"></video></div>
+        <div class="night__body">
+          <div class="night__copy">
+            <h3 class="night__name">R&amp;B Sunday</h3>
+            <p class="night__time">11am to 4pm</p>
+            <p class="night__text">Cris plays R&amp;B all afternoon.</p>
+            <a class="btn btn--glass" href="https://porkysbackyard.com">Reserve a table</a>
+          </div>
+          <button class="record" type="button" data-sample="" data-title="R&amp;B Sunday" aria-pressed="false">
+            <svg class="record__disc" viewBox="0 0 200 200" aria-hidden="true"><use href="#vinyl"/></svg>
+            <svg class="record__arm" viewBox="0 0 60 120" aria-hidden="true"><circle cx="46" cy="14" r="9" fill="#efece6"/><path d="M46 14 40 78 20 104" fill="none" stroke="#efece6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="m24 98-9 14" stroke="#efece6" stroke-width="9" stroke-linecap="round"/></svg>
+            <span class="record__label">Play a sample</span>
+          </button>
         </div>
       </article>
-
-      <p class="week__note"><b>Line dance</b> takes the 1st and 3rd Fridays.</p>
+      </div>
     </section>
 
-    <section class="room" id="clips">
-      <div class="wrap">
-        <h2 class="h2">From the floor</h2>
-        <div class="reel">
-          <figure>
-            <video src="media/zydeco-saturday.mp4" autoplay muted loop playsinline preload="metadata" aria-label="Dancing at Zydeco Saturday"></video>
-            <figcaption>Zydeco Saturday</figcaption>
-          </figure>
-          <figure>
-            <video src="media/latin-night.mp4" autoplay muted loop playsinline preload="metadata" aria-label="Latin Night at Porky's Backyard"></video>
-            <figcaption>Latin Night</figcaption>
-          </figure>
-          <figure>
-            <video src="media/cris-invite.mp4" poster="media/cris-invite-poster.jpg" controls playsinline preload="none" aria-label="Cris Coke inviting you to Porky's"></video>
-            <figcaption>A word from Cris</figcaption>
-          </figure>
-          <figure>
-            <img src="images/floor.jpg" alt="The dance floor at Porky's Backyard" loading="lazy" width="960" height="1200">
-            <figcaption>Saturday night</figcaption>
-          </figure>
-        </div>
+    <section class="wrap floor" id="clips">
+      <h2 class="h2">From the floor</h2>
+      <div class="reel">
+        <figure class="reel__wide">
+          <img src="images/full-house.jpg" alt="A full house at Porky&rsquo;s Backyard under the supercars on lifts" loading="lazy" width="1141" height="890">
+          <figcaption>Full house</figcaption>
+        </figure>
+        <figure>
+          <div class="clip">
+            <video src="media/cris-invite.mp4" poster="media/cris-invite-poster.jpg" playsinline preload="none" aria-label="Cris Coke inviting you to Porky&rsquo;s"></video>
+            <button class="clip__play" type="button" aria-label="Play a word from Cris"><span class="play" aria-hidden="true"></span></button>
+          </div>
+          <figcaption>A word from Cris</figcaption>
+        </figure>
+        <figure>
+          <video class="js-loop" src="media/latin-night.mp4" poster="media/latin-night.jpg" muted loop playsinline preload="none" aria-label="Dancing at Latin Night"></video>
+          <figcaption>Latin Night</figcaption>
+        </figure>
       </div>
     </section>
 
     <section class="wrap about" id="about">
-      <div class="about__photo"><img src="images/cris-hero.jpg" alt="DJ Cris Coke" loading="lazy" width="980" height="1470"></div>
+      <div class="about__photo"><img src="images/cris-portrait.jpg" alt="DJ Cris Coke at Porky&rsquo;s Backyard" loading="lazy" width="980" height="1470"></div>
       <div>
         <h2 class="h2">About Cris</h2>
-        <dl class="tape">
-          <div><dt>Crew</dt><dd>Ruff Ryders<small>Official tour DJ</small></dd></div>
-          <div><dt>Rode with</dt><dd>DMX<small>Road manager and backup DJ</small></dd></div>
-          <div><dt>On air</dt><dd>Ruff Ryders Radio</dd></div>
-          <div><dt>Discipline</dt><dd>Muay Thai<small>Fighter and coach</small></dd></div>
-          <div><dt>Home</dt><dd>Porky&rsquo;s Backyard<small>Resident DJ and promoter</small></dd></div>
+        <dl class="credits">
+          <div><dt>Ruff Ryders</dt><dd>Official tour DJ</dd></div>
+          <div><dt>DMX</dt><dd>Road manager and backup DJ</dd></div>
+          <div><dt>Ruff Ryders Radio</dt><dd>On-air DJ</dd></div>
+          <div><dt>Muay Thai</dt><dd>Fighter and coach</dd></div>
         </dl>
       </div>
     </section>
 
-    <section class="room" id="contact">
-      <div class="wrap">
-        <h2 class="h2">Contact Cris</h2>
-        <p class="sub">Bands, DJs, and promoters: pitch a night or ask about playing Porky&rsquo;s.</p>
-        <a class="contact__mail" href="mailto:DjCrisCoke@gmail.com?subject=Porky%27s%20Backyard%20entertainment">DjCrisCoke@gmail.com</a>
-        <div class="contact__links">
-          <a class="btn btn--icon" href="https://www.instagram.com/cris_coke_mma/" aria-label="Cris Coke on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg></a>
-          <a class="btn btn--icon" href="https://www.facebook.com/CrisCokeRR/" aria-label="Cris Coke on Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg></a>
+    <section class="contact" id="contact">
+      <div class="contact__in">
+        <div>
+          <h2 class="h2">Contact Cris</h2>
+          <p class="contact__text">Bands, DJs, and promoters: pitch a night or ask about playing Porky&rsquo;s.</p>
         </div>
-        <p class="contact__where">Porky&rsquo;s Backyard, 5131 Atascocita Rd, Humble, TX 77346. <a href="https://porkysbackyard.com">porkysbackyard.com</a></p>
+        <div>
+          <a class="contact__mail" href="mailto:DjCrisCoke@gmail.com?subject=Porky%27s%20Backyard%20entertainment">DjCrisCoke@gmail.com</a>
+          <div class="contact__links">
+            <a class="social" href="https://www.instagram.com/cris_coke_mma/" aria-label="Cris Coke on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg></a>
+            <a class="social" href="https://www.facebook.com/CrisCokeRR/" aria-label="Cris Coke on Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg></a>
+          </div>
+          <p class="contact__where"><a href="https://porkysbackyard.com">Porky&rsquo;s Backyard</a><br>5131 Atascocita Rd, Humble, TX 77346</p>
+        </div>
       </div>
+      <p class="contact__legal">&copy; 2026 DJ Cris Coke</p>
     </section>
   </main>
 
-  <footer class="foot">
-    <svg aria-hidden="true"><use href="#patch"/></svg>
-    <p>&copy; 2026 DJ Cris Coke</p>
-  </footer>
-
-  <!-- Mix player: stays at the bottom of the screen. The Podomatic player loads on first play. -->
-  <aside class="player" id="player" aria-label="Mix player">
-    <div class="player__drawer">
-      <iframe title="Ruff Ryders Radio mix by DJ Cris Coke" data-src="https://www.podomatic.com/embed/html5/episode/10463139?social=twitter&amp;style=square" allow="autoplay" loading="lazy"></iframe>
-    </div>
+  <!-- Player bar: opens on the Ruff Ryders Radio mix (loads from Podomatic on first play)
+       and switches to a night's sample when its record is pressed. -->
+  <aside class="player" id="player" aria-label="Music player">
+    <div class="player__drawer"><iframe title="Music player" data-mix="https://www.podomatic.com/embed/html5/episode/10463139?social=twitter&amp;style=square" allow="autoplay; encrypted-media"></iframe></div>
     <div class="player__bar">
-      <button class="player__btn" type="button" aria-expanded="false" aria-label="Play the mix"><span class="play" aria-hidden="true"></span></button>
-      <p class="player__meta"><b>Ruff Ryders Radio mix</b><span>DJ Cris Coke, about an hour</span></p>
-      <a class="player__out" href="https://www.podomatic.com/podcasts/info29667/episodes/2023-01-21T12_10_39-08_00">Open on Podomatic</a>
+      <button class="player__btn" type="button" aria-pressed="false" aria-label="Play"><span class="play" aria-hidden="true"></span></button>
+      <p class="player__meta" aria-live="polite"><b>Ruff Ryders Radio mix</b><span>DJ Cris Coke, about an hour</span></p>
+      <span class="player__eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
     </div>
   </aside>
 
   <script>
+    const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
+    const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
     // Night picker: opens on today's night when there is one, otherwise Saturday.
-    const tabs = [...document.querySelectorAll('[role="tab"]')];
-    const panels = tabs.map(t => document.getElementById(t.getAttribute('aria-controls')));
+    const tabs = $$('[role="tab"]'), panels = tabs.map(t => document.getElementById(t.getAttribute('aria-controls')));
     function pick(i, focus) {
       tabs.forEach((t, j) => {
-        const on = i === j;
+        const on = i === j, v = $('video', panels[j]);
         t.setAttribute('aria-selected', on);
         t.tabIndex = on ? 0 : -1;
         panels[j].hidden = !on;
-        const v = panels[j].querySelector('video');
-        if (v) { on ? v.play().catch(() => {}) : v.pause(); }
+        if (v) on && !still ? v.play().catch(() => {}) : v.pause();
       });
       if (focus) tabs[i].focus();
     }
     tabs.forEach((t, i) => {
       t.addEventListener('click', () => pick(i));
       t.addEventListener('keydown', e => {
-        if (e.key === 'ArrowRight') pick((i + 1) % tabs.length, true);
-        if (e.key === 'ArrowLeft') pick((i + tabs.length - 1) % tabs.length, true);
+        const step = { ArrowRight: 1, ArrowLeft: -1 }[e.key];
+        if (step) pick((i + step + tabs.length) % tabs.length, true);
       });
     });
     const today = { 3: 0, 4: 1, 5: 2, 6: 3, 0: 4 }[new Date().getDay()];
     pick(today === undefined ? 3 : today);
 
-    // Mix player
-    const player = document.getElementById('player');
-    const playBtn = player.querySelector('.player__btn');
-    const frame = player.querySelector('iframe');
-    function togglePlayer(open) {
-      const isOpen = player.classList.toggle('is-open', open);
-      playBtn.setAttribute('aria-expanded', isOpen);
-      playBtn.setAttribute('aria-label', isOpen ? 'Close the mix player' : 'Play the mix');
-      if (isOpen && !frame.src) frame.src = frame.dataset.src;
+    // Player: one thing plays at a time, either the radio mix or a night's sample.
+    const player = $('#player'), btn = $('.player__btn'), frame = $('iframe', player), records = $$('.record');
+    const mix = { title: 'Ruff Ryders Radio mix', note: 'DJ Cris Coke, about an hour', src: frame.dataset.mix };
+    let track = mix, playing = false;
+    function show() {
+      $('b', player).textContent = track.title;
+      $('.player__meta span').textContent = track.note;
+      btn.setAttribute('aria-pressed', playing);
+      btn.setAttribute('aria-label', (playing ? 'Stop ' : 'Play ') + track.title);
+      player.classList.toggle('is-playing', playing);
+      player.classList.toggle('is-open', playing && !!track.src);
+      if (playing && track.src) { if (frame.getAttribute('src') !== track.src) frame.src = track.src; }
+      else frame.removeAttribute('src');
+      records.forEach(r => {
+        const on = playing && track.el === r;
+        r.setAttribute('aria-pressed', on);
+        $('.record__label', r).textContent = on ? 'Stop' : 'Play a sample';
+      });
     }
-    playBtn.addEventListener('click', () => togglePlayer());
-    // Night samples: a button shows only when its night has an embed link.
-    const nowPlaying = player.querySelector('.player__meta b');
-    document.querySelectorAll('.sample').forEach(b => {
-      if (!b.dataset.sample) return;
-      b.hidden = false;
-      b.addEventListener('click', () => { frame.src = b.dataset.sample; nowPlaying.textContent = b.dataset.title; togglePlayer(true); });
+    btn.addEventListener('click', () => { playing = !playing; show(); });
+    records.forEach(r => r.addEventListener('click', () => {
+      if (track.el === r) playing = !playing;
+      else {
+        track = { el: r, title: r.dataset.title, note: r.dataset.sample ? 'Sample' : 'Sample coming soon', src: r.dataset.sample };
+        playing = true;
+      }
+      show();
+    }));
+
+    // Clips: loop only while on screen; Cris's message plays with sound on tap.
+    const seen = new IntersectionObserver(es => es.forEach(e => e.isIntersecting && !still ? e.target.play().catch(() => {}) : e.target.pause()), { threshold: .3 });
+    $$('.js-loop').forEach(v => seen.observe(v));
+    $('.clip__play').addEventListener('click', e => {
+      const v = $('.clip video');
+      e.currentTarget.remove(); v.controls = true; v.play(); v.focus();
     });
   </script>
 </body>
