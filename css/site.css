@@ -91,6 +91,8 @@ img, video, svg { display: block; max-width: 100%; }
 .bout__name, .bout__note { grid-column: 2; }
 .bout__name { align-self: end; }
 .bout__note { align-self: start; color: var(--steel); font-size: 1rem; }
+.bout__time { display: block; margin-bottom: .1rem; font-family: var(--display); font-weight: 800; font-size: 1.45rem; line-height: 1.05; letter-spacing: .02em; text-transform: uppercase; color: var(--bone); }
+.bout--main .bout__time { color: var(--gold); }
 .bout__tag { display: inline-block; position: relative; top: -.3em; margin-left: .4rem; padding: .22rem .4rem .1rem; background: var(--gold); color: var(--black); font-size: 1rem; letter-spacing: .06em; }
 .card__head { display: flex; align-items: flex-start; justify-content: space-between; gap: 1rem; }
 .stamp { flex: none; margin-top: .2rem; padding: .5rem .7rem .35rem; border: 3px solid var(--gold); color: var(--gold); font-family: var(--display); font-weight: 900; font-size: 1.6rem; line-height: .88; text-align: center; text-transform: uppercase; transform: rotate(7deg); }
@@ -157,7 +159,8 @@ img, video, svg { display: block; max-width: 100%; }
   .bout { grid-template-columns: 11rem minmax(0, 5fr) minmax(0, 6fr); padding: 1.2rem 0 1rem; }
   .bout__day { grid-row: auto; font-size: 6.5rem; }
   .bout__name { align-self: center; }
-  .bout__note { grid-column: 3; align-self: center; justify-self: end; text-align: right; }
+  .bout__note { grid-column: 3; align-self: center; justify-self: end; text-align: right; max-width: 27rem; }
+  .bout__time { font-size: 1.9rem; }
   .stamp { font-size: 2.4rem; margin-right: 2rem; }
   .bout__name { font-size: 3.6rem; }
   .bout__note { font-size: 1.15rem; }
