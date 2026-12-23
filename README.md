@@ -19,7 +19,8 @@ All from Porky's own reels in the marketing shared drive:
 
 | On the site | Source reel |
 | --- | --- |
-| Hero portrait, "A word from Cris" clip (with sound) | Cris Zydeco Promo.mp4 |
+| Hero portrait | Photo Austin supplied (cropped from a phone screenshot; replace with the original file when available) |
+| "A word from Cris" clip (with sound) | Cris Zydeco Promo.mp4 |
 | Zydeco Saturday clip, DJ booth photo, dance floor photo | Zydeco Recap.mp4 |
 | Latin Night clip | Latin Promo Dec 11.mp4 |
 

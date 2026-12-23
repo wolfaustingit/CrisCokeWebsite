@@ -58,7 +58,7 @@ img, video, svg { display: block; max-width: 100%; }
 
 .hero { position: relative; overflow: hidden; background: var(--black); }
 .hero__photo { position: relative; }
-.hero__photo img { width: 100%; height: min(84vh, 46rem); object-fit: cover; object-position: 50% 10%; filter: grayscale(1) contrast(1.25) brightness(.92); }
+.hero__photo img { width: 100%; height: min(84vh, 46rem); object-fit: cover; object-position: 50% 8%; filter: grayscale(1) contrast(1.18); }
 .hero__photo::after { content: ""; position: absolute; inset: 40% 0 0 0; background: linear-gradient(to bottom, rgba(0, 0, 0, 0), #000 85%); }
 .hero__copy { position: relative; z-index: 2; margin-top: -13rem; padding: 0 var(--gutter) 3rem; }
 .hero__name {
