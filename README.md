@@ -32,6 +32,11 @@ The bar at the bottom loads the Ruff Ryders Radio episode from Podomatic when so
 To feature a different mix, change the `data-src` on the iframe near the end of `index.html`
 to a Mixcloud, SoundCloud or Podomatic embed link.
 
+## Night samples
+
+Each night except Wednesday has a hidden "Play a sample" button. Paste an embed link (Spotify, Apple Music,
+Mixcloud or SoundCloud) into that night's `data-sample=""` in `index.html` and the button appears.
+
 ## Before this goes live
 
 - Press play on the mix bar on the live site and confirm the Podomatic player loads.

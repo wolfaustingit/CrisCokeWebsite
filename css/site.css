@@ -54,7 +54,7 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 .top nav a { text-decoration: none; }
 .top nav a:hover { color: var(--amber); }
 .hero__copy { position: relative; z-index: 2; padding: 0 var(--gutter) clamp(2rem, 6vw, 4rem); }
-.hero__name { font-family: var(--gothic); font-weight: 800; font-size: clamp(4.6rem, 21vw, 10rem); line-height: .86; letter-spacing: -.01em; }
+.hero__name { text-wrap: balance; font-family: var(--gothic); font-weight: 800; font-size: clamp(4.6rem, 21vw, 10rem); line-height: .86; letter-spacing: -.01em; }
 .hero__role { margin-top: 1rem; font-size: clamp(1.1rem, 2.2vw, 1.35rem); max-width: 26rem; }
 .hero__actions { display: flex; flex-wrap: wrap; gap: .7rem; margin-top: 1.5rem; }
 
@@ -76,7 +76,9 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 .night__text { margin-top: .7rem; color: var(--muted); max-width: 30rem; }
 .night__who { margin-top: 1rem; display: flex; flex-wrap: wrap; gap: .4rem; }
 .night__who li { padding: .25rem .65rem; border: 1px solid var(--line); border-radius: 999px; font-size: .95rem; font-weight: 600; }
-.night .btn { margin-top: 1.25rem; }
+.night .btn { margin-top: 1.25rem; margin-right: .4rem; }
+.sample[hidden] { display: none; }
+.night__pick { margin-top: 1rem; font-weight: 700; color: var(--amber); }
 .week__note { margin-top: 1.25rem; color: var(--muted); }
 .week__note b { color: var(--paper); font-weight: 700; }
 
@@ -104,6 +106,9 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 .contact__mail { display: inline-block; margin-top: 1.25rem; color: var(--amber); font-weight: 800; font-size: clamp(1.35rem, 5.6vw, 2.6rem); letter-spacing: -.02em; text-decoration-thickness: 2px; text-underline-offset: .2em; overflow-wrap: anywhere; }
 .contact__mail:hover { color: var(--paper); }
 .contact__links { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 1.75rem; }
+.btn--icon { padding: .8rem; }
+.btn--icon svg { width: 1.5rem; height: 1.5rem; fill: currentColor; }
+.btn--icon:hover { color: var(--amber); }
 .contact__where { margin-top: 2rem; color: var(--muted); }
 .contact__where a { color: var(--paper); }
 .foot { padding: 1.5rem var(--gutter) 2rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; display: flex; align-items: center; gap: .75rem; }
