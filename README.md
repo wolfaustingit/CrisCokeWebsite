@@ -7,9 +7,9 @@ Plain HTML and CSS. No build step: open `index.html` in a browser to view it.
 ## Files
 
 - `index.html` – all page content
-- `css/site.css` – all styles; the color for each night is set at the top
-- `logo.svg`, `favicon.svg` – the record mark (a record cut into a C, one ring per weekly night)
-- `fonts/` – Unbounded and Sofia Sans (SIL Open Font License), self-hosted
+- `css/site.css` – all styles; the five colors are set at the top
+- `logo.png`, `favicon.svg` – the CC patch logo (the live version is drawn in `index.html`)
+- `fonts/` – Grenze Gotisch, Sofia Sans Extra Condensed and Sofia Sans (SIL Open Font License), self-hosted
 - `images/` – hero portrait, DJ booth, dance floor
 - `media/` – the three clips and the poster frame for Cris's video
 
